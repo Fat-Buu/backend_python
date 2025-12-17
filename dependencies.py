@@ -1,0 +1,1 @@
+# สำหรับ dependency injection, database, etc.

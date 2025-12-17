@@ -1,8 +1,6 @@
 from fastapi import FastAPI
+from .routes import users
 
-app = FastAPI()
+app = FastAPI(root_path="/backend-python")
 
-
-@app.get("/")
-def read_root():
-    return {"Hello": "World"}
+app.include_router(users.router, prefix="/api/v1/users", tags=["users"])
